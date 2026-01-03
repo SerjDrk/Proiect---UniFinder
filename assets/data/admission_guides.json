@@ -1,0 +1,358 @@
+{
+  "generic": {
+    "steps": [
+      "Informeaza-te pe platforma eAdmitere daca universitatea o foloseste",
+      "Pregateste documentele de baza (ID, diploma BAC, acte suplimentare cerute)",
+      "Verifica calendarul si termenele publicate pe site-ul universitatii"
+    ],
+    "documents": [
+      "Buletin/ID",
+      "Diploma de bacalaureat",
+      "Certificat medical (daca este solicitat)",
+      "Fotografii tip pasaport"
+    ],
+    "calendar": []
+  },
+  "universities": [
+    {
+      "universityId": "usm",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://admitere.usm.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [
+        {
+          "label": "Taxe studii 2025-2026",
+          "date": "https://usm.md/wp-content/uploads/LISTA-TAXE-de-STUDII-2025-2026.pdf"
+        },
+        {
+          "label": "Taxe bachelor",
+          "date": "https://admitere.usm.md/?page_id=3740"
+        },
+        {
+          "label": "Taxe master",
+          "date": "https://admitere.usm.md/?page_id=3741"
+        }
+      ],
+      "applyLink": "https://admitere.usm.md/"
+    },
+    {
+      "universityId": "utm",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/"
+    },
+    {
+      "universityId": "asem",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://admitere.ase.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://admitere.ase.md/"
+    },
+    {
+      "universityId": "usmf",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://admission.usmf.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://admission.usmf.md/"
+    },
+    {
+      "universityId": "upsc",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://upsc.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://upsc.md/"
+    },
+    {
+      "universityId": "usarb",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://usarb.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://usarb.md/"
+    },
+    {
+      "universityId": "amtap",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://amtap.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [
+        {
+          "label": "Taxe studii 2025-2026",
+          "date": "https://amtap.md/sites/default/files/2025-07/Taxe%20de%20studii%20a.u.%202025-2026.pdf"
+        }
+      ],
+      "applyLink": "https://amtap.md/"
+    },
+    {
+      "universityId": "amfa",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://amfa.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://amfa.md/"
+    },
+    {
+      "universityId": "police_academy",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://academy.police.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [
+        {
+          "label": "Taxe studii 2025-2026",
+          "date": "https://academy.police.md/wp-content/uploads/2025/07/TaxeStudii2025-2026.pdf"
+        }
+      ],
+      "applyLink": "https://academy.police.md/"
+    },
+    {
+      "universityId": "usem",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://usem.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://usem.md/"
+    },
+    {
+      "universityId": "uspee",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://uspee.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://uspee.md/"
+    },
+    {
+      "universityId": "ulim",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://ulim.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [
+        {
+          "label": "Taxe bachelor",
+          "date": "https://ulim.md/licenta/taxa-de-studii/"
+        },
+        {
+          "label": "Taxe master",
+          "date": "https://ulim.md/masterat-2/taxa-de-studii/"
+        },
+        {
+          "label": "Taxe doctorate",
+          "date": "https://ulim.md/doctorat/taxa-de-studii/"
+        }
+      ],
+      "applyLink": "https://ulim.md/"
+    },
+    {
+      "universityId": "iminova",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://www.imi-nova.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://www.imi-nova.md/"
+    },
+    {
+      "universityId": "criminology_institute",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://old.criminology.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://old.criminology.md/"
+    },
+    {
+      "universityId": "slavonic_university",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://usch.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://usch.md/"
+    },
+    {
+      "universityId": "uccm",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://uccm.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://uccm.md/"
+    },
+    {
+      "universityId": "aum",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://aum.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://aum.md/"
+    },
+    {
+      "universityId": "comrat",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: https://kdu.md/",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": "https://kdu.md/"
+    },
+    {
+      "universityId": "cahul",
+      "steps": [
+        "Creaza cont pe eAdmitere (daca universitatea accepta) sau pe portalul propriu",
+        "Completeaza profilul si incarca documentele scanate",
+        "Achita taxa de inscriere daca este necesara",
+        "Urmeaza instructiunile de validare/confirmare pe email/telefon"
+      ],
+      "documents": [
+        "Consulta portalul: None",
+        "ID",
+        "Diploma BAC"
+      ],
+      "calendar": [],
+      "applyLink": null
+    }
+  ]
+}

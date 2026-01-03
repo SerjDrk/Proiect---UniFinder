@@ -1,0 +1,967 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Imi place sa repar obiecte.",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 1.0
+    },
+    {
+      "id": "q2",
+      "text": "Prefer activitati manuale.",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 1.0
+    },
+    {
+      "id": "q3",
+      "text": "Ma atrag uneltele.",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 1.0
+    },
+    {
+      "id": "q4",
+      "text": "Imi place munca practica.",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 1.0
+    },
+    {
+      "id": "q5",
+      "text": "Imi place sa construiesc.",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 1.0
+    },
+    {
+      "id": "q6",
+      "text": "Prefer instructiuni clare.",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 1.0
+    },
+    {
+      "id": "q7",
+      "text": "Exersez R in activitati zilnice 0",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.8
+    },
+    {
+      "id": "q8",
+      "text": "Exersez R in activitati zilnice 1",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.8
+    },
+    {
+      "id": "q9",
+      "text": "Exersez R in activitati zilnice 2",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.8
+    },
+    {
+      "id": "q10",
+      "text": "Exersez R in activitati zilnice 3",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.8
+    },
+    {
+      "id": "q11",
+      "text": "Imi place sa investighez probleme.",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 1.0
+    },
+    {
+      "id": "q12",
+      "text": "Analizez date cu placere.",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 1.0
+    },
+    {
+      "id": "q13",
+      "text": "Ma atrag conceptele abstracte.",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 1.0
+    },
+    {
+      "id": "q14",
+      "text": "Citesc articole stiintifice.",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 1.0
+    },
+    {
+      "id": "q15",
+      "text": "Formulez ipoteze.",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 1.0
+    },
+    {
+      "id": "q16",
+      "text": "Imi place logica.",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 1.0
+    },
+    {
+      "id": "q17",
+      "text": "Exersez I in activitati zilnice 0",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 0.8
+    },
+    {
+      "id": "q18",
+      "text": "Exersez I in activitati zilnice 1",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 0.8
+    },
+    {
+      "id": "q19",
+      "text": "Exersez I in activitati zilnice 2",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 0.8
+    },
+    {
+      "id": "q20",
+      "text": "Exersez I in activitati zilnice 3",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 0.8
+    },
+    {
+      "id": "q21",
+      "text": "Imi place sa desenez.",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 1.0
+    },
+    {
+      "id": "q22",
+      "text": "Imi plac ideile noi.",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 1.0
+    },
+    {
+      "id": "q23",
+      "text": "Ma inspir din arta.",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 1.0
+    },
+    {
+      "id": "q24",
+      "text": "Prezint concepte vizual.",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 1.0
+    },
+    {
+      "id": "q25",
+      "text": "Scriu povesti.",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 1.0
+    },
+    {
+      "id": "q26",
+      "text": "Experimentez culori.",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 1.0
+    },
+    {
+      "id": "q27",
+      "text": "Exersez A in activitati zilnice 0",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 0.8
+    },
+    {
+      "id": "q28",
+      "text": "Exersez A in activitati zilnice 1",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 0.8
+    },
+    {
+      "id": "q29",
+      "text": "Exersez A in activitati zilnice 2",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 0.8
+    },
+    {
+      "id": "q30",
+      "text": "Exersez A in activitati zilnice 3",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 0.8
+    },
+    {
+      "id": "q31",
+      "text": "Ajut oamenii.",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 1.0
+    },
+    {
+      "id": "q32",
+      "text": "Ascult si ofer sprijin.",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 1.0
+    },
+    {
+      "id": "q33",
+      "text": "Facilitiez discutii.",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 1.0
+    },
+    {
+      "id": "q34",
+      "text": "Imi place voluntariatul.",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 1.0
+    },
+    {
+      "id": "q35",
+      "text": "Explic concepte altora.",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 1.0
+    },
+    {
+      "id": "q36",
+      "text": "Coordonez mentorat.",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 1.0
+    },
+    {
+      "id": "q37",
+      "text": "Exersez S in activitati zilnice 0",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.8
+    },
+    {
+      "id": "q38",
+      "text": "Exersez S in activitati zilnice 1",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.8
+    },
+    {
+      "id": "q39",
+      "text": "Exersez S in activitati zilnice 2",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.8
+    },
+    {
+      "id": "q40",
+      "text": "Exersez S in activitati zilnice 3",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.8
+    },
+    {
+      "id": "q41",
+      "text": "Conduc initiative.",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 1.0
+    },
+    {
+      "id": "q42",
+      "text": "Influentiez oameni.",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 1.0
+    },
+    {
+      "id": "q43",
+      "text": "Ma simt bine in competitie.",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 1.0
+    },
+    {
+      "id": "q44",
+      "text": "Prezint idei.",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 1.0
+    },
+    {
+      "id": "q45",
+      "text": "Initiez proiecte.",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 1.0
+    },
+    {
+      "id": "q46",
+      "text": "Planific strategii.",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 1.0
+    },
+    {
+      "id": "q47",
+      "text": "Exersez E in activitati zilnice 0",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.8
+    },
+    {
+      "id": "q48",
+      "text": "Exersez E in activitati zilnice 1",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.8
+    },
+    {
+      "id": "q49",
+      "text": "Exersez E in activitati zilnice 2",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.8
+    },
+    {
+      "id": "q50",
+      "text": "Exersez E in activitati zilnice 3",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.8
+    },
+    {
+      "id": "q51",
+      "text": "Organizez informatii.",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 1.0
+    },
+    {
+      "id": "q52",
+      "text": "Respect proceduri.",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 1.0
+    },
+    {
+      "id": "q53",
+      "text": "Imi plac sarcini repetitive.",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 1.0
+    },
+    {
+      "id": "q54",
+      "text": "Lucrez cu tabele.",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 1.0
+    },
+    {
+      "id": "q55",
+      "text": "Creez checkliste.",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 1.0
+    },
+    {
+      "id": "q56",
+      "text": "Verific corectitudinea datelor.",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 1.0
+    },
+    {
+      "id": "q57",
+      "text": "Exersez C in activitati zilnice 0",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.8
+    },
+    {
+      "id": "q58",
+      "text": "Exersez C in activitati zilnice 1",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.8
+    },
+    {
+      "id": "q59",
+      "text": "Exersez C in activitati zilnice 2",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.8
+    },
+    {
+      "id": "q60",
+      "text": "Exersez C in activitati zilnice 3",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.8
+    },
+    {
+      "id": "q61",
+      "text": "Te regasesti des in situatii R (varianta 1)?",
+      "type": "binary",
+      "dimension": "R",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "R",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "R",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q62",
+      "text": "Te regasesti des in situatii R (varianta 2)?",
+      "type": "binary",
+      "dimension": "R",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "R",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "R",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q63",
+      "text": "Te regasesti des in situatii I (varianta 1)?",
+      "type": "binary",
+      "dimension": "I",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "I",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "I",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q64",
+      "text": "Te regasesti des in situatii I (varianta 2)?",
+      "type": "binary",
+      "dimension": "I",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "I",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "I",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q65",
+      "text": "Te regasesti des in situatii A (varianta 1)?",
+      "type": "binary",
+      "dimension": "A",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "A",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "A",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q66",
+      "text": "Te regasesti des in situatii A (varianta 2)?",
+      "type": "binary",
+      "dimension": "A",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "A",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "A",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q67",
+      "text": "Te regasesti des in situatii S (varianta 1)?",
+      "type": "binary",
+      "dimension": "S",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "S",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "S",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q68",
+      "text": "Te regasesti des in situatii S (varianta 2)?",
+      "type": "binary",
+      "dimension": "S",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "S",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "S",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q69",
+      "text": "Te regasesti des in situatii E (varianta 1)?",
+      "type": "binary",
+      "dimension": "E",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "E",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "E",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q70",
+      "text": "Te regasesti des in situatii E (varianta 2)?",
+      "type": "binary",
+      "dimension": "E",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "E",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "E",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q71",
+      "text": "Te regasesti des in situatii C (varianta 1)?",
+      "type": "binary",
+      "dimension": "C",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "C",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "C",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q72",
+      "text": "Te regasesti des in situatii C (varianta 2)?",
+      "type": "binary",
+      "dimension": "C",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Da",
+          "dimension": "C",
+          "weight": 1.0
+        },
+        {
+          "label": "Nu",
+          "dimension": "C",
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "id": "q73",
+      "text": "Alegi rolul preferat intr-un proiect?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune R",
+          "dimension": "R"
+        },
+        {
+          "label": "Optiune I",
+          "dimension": "I"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        },
+        {
+          "label": "Optiune S",
+          "dimension": "S"
+        }
+      ]
+    },
+    {
+      "id": "q74",
+      "text": "Ce feedback iti place?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune C",
+          "dimension": "C"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        },
+        {
+          "label": "Optiune I",
+          "dimension": "I"
+        },
+        {
+          "label": "Optiune S",
+          "dimension": "S"
+        }
+      ]
+    },
+    {
+      "id": "q75",
+      "text": "Cum preferi sa inveti?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune R",
+          "dimension": "R"
+        },
+        {
+          "label": "Optiune I",
+          "dimension": "I"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        },
+        {
+          "label": "Optiune S",
+          "dimension": "S"
+        }
+      ]
+    },
+    {
+      "id": "q76",
+      "text": "Ce situatie te motiveaza?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune E",
+          "dimension": "E"
+        },
+        {
+          "label": "Optiune S",
+          "dimension": "S"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        },
+        {
+          "label": "Optiune R",
+          "dimension": "R"
+        }
+      ]
+    },
+    {
+      "id": "q77",
+      "text": "Ce activitate alegi intr-o tabara?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune R",
+          "dimension": "R"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        },
+        {
+          "label": "Optiune S",
+          "dimension": "S"
+        },
+        {
+          "label": "Optiune E",
+          "dimension": "E"
+        }
+      ]
+    },
+    {
+      "id": "q78",
+      "text": "Ce curs extracurricular ai alege?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune I",
+          "dimension": "I"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        },
+        {
+          "label": "Optiune E",
+          "dimension": "E"
+        },
+        {
+          "label": "Optiune C",
+          "dimension": "C"
+        }
+      ]
+    },
+    {
+      "id": "q79",
+      "text": "Ce responsabilitate in club?",
+      "type": "multi",
+      "weight": 1.0,
+      "options": [
+        {
+          "label": "Optiune E",
+          "dimension": "E"
+        },
+        {
+          "label": "Optiune S",
+          "dimension": "S"
+        },
+        {
+          "label": "Optiune C",
+          "dimension": "C"
+        },
+        {
+          "label": "Optiune A",
+          "dimension": "A"
+        }
+      ]
+    },
+    {
+      "id": "q80",
+      "text": "Situtie practica pentru S #80",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.9
+    },
+    {
+      "id": "q81",
+      "text": "Situtie practica pentru R #81",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.9
+    },
+    {
+      "id": "q82",
+      "text": "Situtie practica pentru A #82",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 0.9
+    },
+    {
+      "id": "q83",
+      "text": "Situtie practica pentru R #83",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.9
+    },
+    {
+      "id": "q84",
+      "text": "Situtie practica pentru S #84",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.9
+    },
+    {
+      "id": "q85",
+      "text": "Situtie practica pentru E #85",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.9
+    },
+    {
+      "id": "q86",
+      "text": "Situtie practica pentru R #86",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.9
+    },
+    {
+      "id": "q87",
+      "text": "Situtie practica pentru E #87",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.9
+    },
+    {
+      "id": "q88",
+      "text": "Situtie practica pentru S #88",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.9
+    },
+    {
+      "id": "q89",
+      "text": "Situtie practica pentru R #89",
+      "type": "likert",
+      "dimension": "R",
+      "weight": 0.9
+    },
+    {
+      "id": "q90",
+      "text": "Situtie practica pentru C #90",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.9
+    },
+    {
+      "id": "q91",
+      "text": "Situtie practica pentru S #91",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.9
+    },
+    {
+      "id": "q92",
+      "text": "Situtie practica pentru C #92",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.9
+    },
+    {
+      "id": "q93",
+      "text": "Situtie practica pentru C #93",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.9
+    },
+    {
+      "id": "q94",
+      "text": "Situtie practica pentru E #94",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.9
+    },
+    {
+      "id": "q95",
+      "text": "Situtie practica pentru E #95",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.9
+    },
+    {
+      "id": "q96",
+      "text": "Situtie practica pentru E #96",
+      "type": "likert",
+      "dimension": "E",
+      "weight": 0.9
+    },
+    {
+      "id": "q97",
+      "text": "Situtie practica pentru S #97",
+      "type": "likert",
+      "dimension": "S",
+      "weight": 0.9
+    },
+    {
+      "id": "q98",
+      "text": "Situtie practica pentru C #98",
+      "type": "likert",
+      "dimension": "C",
+      "weight": 0.9
+    },
+    {
+      "id": "q99",
+      "text": "Situtie practica pentru A #99",
+      "type": "likert",
+      "dimension": "A",
+      "weight": 0.9
+    },
+    {
+      "id": "q100",
+      "text": "Situtie practica pentru I #100",
+      "type": "likert",
+      "dimension": "I",
+      "weight": 0.9
+    }
+  ]
+}

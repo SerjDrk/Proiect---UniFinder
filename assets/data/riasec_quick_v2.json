@@ -1,0 +1,849 @@
+{
+  "meta": {
+    "schema_version": "2.0",
+    "generated_at": "2026-01-03",
+    "quiz_id": "riasec-v2-quick",
+    "title": "Test RIASEC (Quick) – 24 intrebari, raspunsuri variate",
+    "language": "ro",
+    "estimated_minutes": 4,
+    "scoring": {
+      "dimensions": [
+        "R",
+        "I",
+        "A",
+        "S",
+        "E",
+        "C"
+      ],
+      "method": "sum(weights)",
+      "notes": "forced_pair: +2 pentru dimensiunea aleasa; single_choice: distribuie puncte; likert_discrete: 0..4 * weight."
+    }
+  },
+  "dimensions": [
+    {
+      "code": "R",
+      "name": "Realistic (practic/tehnic)"
+    },
+    {
+      "code": "I",
+      "name": "Investigativ (analitic/stintific)"
+    },
+    {
+      "code": "A",
+      "name": "Artistic (creativ)"
+    },
+    {
+      "code": "S",
+      "name": "Social (ajutor/educatie)"
+    },
+    {
+      "code": "E",
+      "name": "Intreprinzator (leadership/vanzari)"
+    },
+    {
+      "code": "C",
+      "name": "Conventional (organizare/date)"
+    }
+  ],
+  "ui_hints": {
+    "question_card_style": "rounded_20",
+    "answer_style": "big_buttons",
+    "microcopy": {
+      "next_disabled": "Alege un raspuns ca sa continui",
+      "checkpoint_title": "Super! Inca putin.",
+      "checkpoint_subtitle": "Estimat ramas: {minutes_left} min"
+    },
+    "checkpoints_every": 6
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa repar/montez ceva cu mainile mele.",
+        "weights": {
+          "R": 2
+        }
+      },
+      "right": {
+        "label": "Sa analizez un mister si sa gasesc explicatia.",
+        "weights": {
+          "I": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q02",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa desenez/creez ceva original.",
+        "weights": {
+          "A": 2
+        }
+      },
+      "right": {
+        "label": "Sa organizez un plan pas cu pas si sa-l urmez.",
+        "weights": {
+          "C": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q03",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa explic cuiva si sa-l ajut sa invete.",
+        "weights": {
+          "S": 2
+        }
+      },
+      "right": {
+        "label": "Sa conving oamenii de o idee si sa conduc.",
+        "weights": {
+          "E": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q04",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa lucrez cu unelte/aparate si sa vad rezultatul imediat.",
+        "weights": {
+          "R": 2
+        }
+      },
+      "right": {
+        "label": "Sa fac experimente si sa testez ipoteze.",
+        "weights": {
+          "I": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q05",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa creez continut (design, video, muzica).",
+        "weights": {
+          "A": 2
+        }
+      },
+      "right": {
+        "label": "Sa tin evidenta, tabele, documente, ordine.",
+        "weights": {
+          "C": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q06",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa ajut direct o persoana (support, consiliere).",
+        "weights": {
+          "S": 2
+        }
+      },
+      "right": {
+        "label": "Sa negociez, sa vand, sa coordonez o echipa.",
+        "weights": {
+          "E": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q07",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa construiesc/proiectez ceva concret.",
+        "weights": {
+          "R": 2
+        }
+      },
+      "right": {
+        "label": "Sa citesc/studiez ca sa inteleg cum functioneaza lucrurile.",
+        "weights": {
+          "I": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q08",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa inventez o solutie neobisnuita.",
+        "weights": {
+          "A": 2
+        }
+      },
+      "right": {
+        "label": "Sa fac proceduri corect, fara greseli.",
+        "weights": {
+          "C": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q09",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa lucrez cu oameni zilnic.",
+        "weights": {
+          "S": 2
+        }
+      },
+      "right": {
+        "label": "Sa imi asum riscuri pentru rezultate mari.",
+        "weights": {
+          "E": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q10",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa repar un sistem defect (PC, bicicleta, aparat).",
+        "weights": {
+          "R": 2
+        }
+      },
+      "right": {
+        "label": "Sa interpretez date si sa trag concluzii.",
+        "weights": {
+          "I": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q11",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa creez ceva frumos si expresiv.",
+        "weights": {
+          "A": 2
+        }
+      },
+      "right": {
+        "label": "Sa administrez, planific, organizez resurse.",
+        "weights": {
+          "C": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q12",
+      "type": "forced_pair",
+      "body": "Ce ti se potriveste mai mult?",
+      "left": {
+        "label": "Sa sprijin/mentorez pe cineva.",
+        "weights": {
+          "S": 2
+        }
+      },
+      "right": {
+        "label": "Sa prezint, sa conduc, sa iau decizii rapide.",
+        "weights": {
+          "E": 2
+        }
+      },
+      "weight": 1.0
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "body": "Ai un proiect de echipa. Ce rol alegi natural?",
+      "weight": 1.0,
+      "options": [
+        {
+          "id": "a",
+          "label": "Fac partea tehnica/hands-on, pun lucrurile in miscare.",
+          "weights": {
+            "R": 3
+          }
+        },
+        {
+          "id": "b",
+          "label": "Caut informatii, analizez si vin cu explicatii.",
+          "weights": {
+            "I": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Vin cu idei de concept si design.",
+          "weights": {
+            "A": 3
+          }
+        },
+        {
+          "id": "d",
+          "label": "Ma ocup de comunicare si sustin echipa.",
+          "weights": {
+            "S": 3
+          }
+        },
+        {
+          "id": "e",
+          "label": "Coordonez, impart sarcini, decid directia.",
+          "weights": {
+            "E": 3
+          }
+        },
+        {
+          "id": "f",
+          "label": "Planific, structurez, urmaresc termenele.",
+          "weights": {
+            "C": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "body": "Cand inveti ceva nou, ce metoda ti se potriveste?",
+      "weight": 1.0,
+      "options": [
+        {
+          "id": "a",
+          "label": "Prin practica imediata (fac si invat).",
+          "weights": {
+            "R": 2,
+            "S": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Prin logica si explicatii (de ce? cum?).",
+          "weights": {
+            "I": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Prin inspiratie si exemple vizuale/audio.",
+          "weights": {
+            "A": 3
+          }
+        },
+        {
+          "id": "d",
+          "label": "Prin discutii si feedback de la oameni.",
+          "weights": {
+            "S": 3
+          }
+        },
+        {
+          "id": "e",
+          "label": "Prin competitie/obiective si rezultate.",
+          "weights": {
+            "E": 3
+          }
+        },
+        {
+          "id": "f",
+          "label": "Prin plan, notite, structura clara.",
+          "weights": {
+            "C": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "body": "Ce tip de munca ti s-ar parea cea mai satisfacatoare?",
+      "weight": 1.0,
+      "options": [
+        {
+          "id": "a",
+          "label": "Sa rezolv defecte si sa imbunatatesc un produs.",
+          "weights": {
+            "R": 3
+          }
+        },
+        {
+          "id": "b",
+          "label": "Sa descopar cauza unei probleme si sa o demonstrez.",
+          "weights": {
+            "I": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Sa creez o identitate vizuala/artistica.",
+          "weights": {
+            "A": 3
+          }
+        },
+        {
+          "id": "d",
+          "label": "Sa ajut persoane sa progreseze.",
+          "weights": {
+            "S": 3
+          }
+        },
+        {
+          "id": "e",
+          "label": "Sa cresc o afacere/proiect si sa atrag oameni.",
+          "weights": {
+            "E": 3
+          }
+        },
+        {
+          "id": "f",
+          "label": "Sa pun ordine in date si procese.",
+          "weights": {
+            "C": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "body": "In stres, tu de obicei:",
+      "weight": 1.0,
+      "options": [
+        {
+          "id": "a",
+          "label": "Te concentrezi pe actiune imediata, rezolvi practic.",
+          "weights": {
+            "R": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "Iei un pas inapoi si analizezi calm.",
+          "weights": {
+            "I": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "Gasesti o abordare creativa/alternativa.",
+          "weights": {
+            "A": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "Cauti sprijin si ajuti si pe altii.",
+          "weights": {
+            "S": 2
+          }
+        },
+        {
+          "id": "e",
+          "label": "Iti asumi conducerea si impingi lucrurile inainte.",
+          "weights": {
+            "E": 2
+          }
+        },
+        {
+          "id": "f",
+          "label": "Te organizezi: lista, prioritati, proceduri.",
+          "weights": {
+            "C": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "body": "Ce ti-ar placea mai mult ca proiect personal (1-2 saptamani)?",
+      "weight": 1.0,
+      "options": [
+        {
+          "id": "a",
+          "label": "Sa construiesc/montez ceva (device/DIY).",
+          "weights": {
+            "R": 3
+          }
+        },
+        {
+          "id": "b",
+          "label": "Sa fac un mini-studiu cu concluzii (date/experiment).",
+          "weights": {
+            "I": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Sa creez un portofoliu (design/arte).",
+          "weights": {
+            "A": 3
+          }
+        },
+        {
+          "id": "d",
+          "label": "Sa organizez un eveniment pentru oameni.",
+          "weights": {
+            "S": 2,
+            "E": 1
+          }
+        },
+        {
+          "id": "e",
+          "label": "Sa vand/promovez un produs si sa cresc venit.",
+          "weights": {
+            "E": 3
+          }
+        },
+        {
+          "id": "f",
+          "label": "Sa fac un sistem de organizare (buget, plan).",
+          "weights": {
+            "C": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "body": "Daca ai alege o activitate dupa scoala, care ar fi?",
+      "weight": 1.0,
+      "options": [
+        {
+          "id": "a",
+          "label": "Atelier/robotica/mecanica.",
+          "weights": {
+            "R": 3,
+            "I": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "Club de stiinta/olimpiade/analiza.",
+          "weights": {
+            "I": 3
+          }
+        },
+        {
+          "id": "c",
+          "label": "Dans/teatru/arte/design.",
+          "weights": {
+            "A": 3
+          }
+        },
+        {
+          "id": "d",
+          "label": "Voluntariat/mentorare/educatie.",
+          "weights": {
+            "S": 3
+          }
+        },
+        {
+          "id": "e",
+          "label": "Dezbateri/leadership/antreprenoriat.",
+          "weights": {
+            "E": 3
+          }
+        },
+        {
+          "id": "f",
+          "label": "Contabilitate/planificare/proiecte.",
+          "weights": {
+            "C": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "likert_discrete",
+      "body": "Iti place sa rezolvi probleme tehnice (aparat/PC) pana iese bine.",
+      "weight": 1.0,
+      "scale": [
+        {
+          "value": 0,
+          "label": "Deloc"
+        },
+        {
+          "value": 1,
+          "label": "Putin"
+        },
+        {
+          "value": 2,
+          "label": "Mediu"
+        },
+        {
+          "value": 3,
+          "label": "Mult"
+        },
+        {
+          "value": 4,
+          "label": "Foarte mult"
+        }
+      ],
+      "weights_by_value": {
+        "0": {
+          "R": 0
+        },
+        "1": {
+          "R": 1
+        },
+        "2": {
+          "R": 2
+        },
+        "3": {
+          "R": 3
+        },
+        "4": {
+          "R": 4
+        }
+      }
+    },
+    {
+      "id": "q20",
+      "type": "likert_discrete",
+      "body": "Iti place sa cercetezi in profunzime un subiect si sa intelegi cauza.",
+      "weight": 1.0,
+      "scale": [
+        {
+          "value": 0,
+          "label": "Deloc"
+        },
+        {
+          "value": 1,
+          "label": "Putin"
+        },
+        {
+          "value": 2,
+          "label": "Mediu"
+        },
+        {
+          "value": 3,
+          "label": "Mult"
+        },
+        {
+          "value": 4,
+          "label": "Foarte mult"
+        }
+      ],
+      "weights_by_value": {
+        "0": {
+          "I": 0
+        },
+        "1": {
+          "I": 1
+        },
+        "2": {
+          "I": 2
+        },
+        "3": {
+          "I": 3
+        },
+        "4": {
+          "I": 4
+        }
+      }
+    },
+    {
+      "id": "q21",
+      "type": "likert_discrete",
+      "body": "Iti place sa creezi ceva original care exprima stilul tau.",
+      "weight": 1.0,
+      "scale": [
+        {
+          "value": 0,
+          "label": "Deloc"
+        },
+        {
+          "value": 1,
+          "label": "Putin"
+        },
+        {
+          "value": 2,
+          "label": "Mediu"
+        },
+        {
+          "value": 3,
+          "label": "Mult"
+        },
+        {
+          "value": 4,
+          "label": "Foarte mult"
+        }
+      ],
+      "weights_by_value": {
+        "0": {
+          "A": 0
+        },
+        "1": {
+          "A": 1
+        },
+        "2": {
+          "A": 2
+        },
+        "3": {
+          "A": 3
+        },
+        "4": {
+          "A": 4
+        }
+      }
+    },
+    {
+      "id": "q22",
+      "type": "likert_discrete",
+      "body": "Te simti bine cand ajuti pe cineva sa se simta mai bine sau sa invete.",
+      "weight": 1.0,
+      "scale": [
+        {
+          "value": 0,
+          "label": "Deloc"
+        },
+        {
+          "value": 1,
+          "label": "Putin"
+        },
+        {
+          "value": 2,
+          "label": "Mediu"
+        },
+        {
+          "value": 3,
+          "label": "Mult"
+        },
+        {
+          "value": 4,
+          "label": "Foarte mult"
+        }
+      ],
+      "weights_by_value": {
+        "0": {
+          "S": 0
+        },
+        "1": {
+          "S": 1
+        },
+        "2": {
+          "S": 2
+        },
+        "3": {
+          "S": 3
+        },
+        "4": {
+          "S": 4
+        }
+      }
+    },
+    {
+      "id": "q23",
+      "type": "likert_discrete",
+      "body": "Te energizeaza ideea de a conduce si a convinge oameni.",
+      "weight": 1.0,
+      "scale": [
+        {
+          "value": 0,
+          "label": "Deloc"
+        },
+        {
+          "value": 1,
+          "label": "Putin"
+        },
+        {
+          "value": 2,
+          "label": "Mediu"
+        },
+        {
+          "value": 3,
+          "label": "Mult"
+        },
+        {
+          "value": 4,
+          "label": "Foarte mult"
+        }
+      ],
+      "weights_by_value": {
+        "0": {
+          "E": 0
+        },
+        "1": {
+          "E": 1
+        },
+        "2": {
+          "E": 2
+        },
+        "3": {
+          "E": 3
+        },
+        "4": {
+          "E": 4
+        }
+      }
+    },
+    {
+      "id": "q24",
+      "type": "likert_discrete",
+      "body": "Iti place ordinea: liste, planuri, verificari, organizare.",
+      "weight": 1.0,
+      "scale": [
+        {
+          "value": 0,
+          "label": "Deloc"
+        },
+        {
+          "value": 1,
+          "label": "Putin"
+        },
+        {
+          "value": 2,
+          "label": "Mediu"
+        },
+        {
+          "value": 3,
+          "label": "Mult"
+        },
+        {
+          "value": 4,
+          "label": "Foarte mult"
+        }
+      ],
+      "weights_by_value": {
+        "0": {
+          "C": 0
+        },
+        "1": {
+          "C": 1
+        },
+        "2": {
+          "C": 2
+        },
+        "3": {
+          "C": 3
+        },
+        "4": {
+          "C": 4
+        }
+      }
+    }
+  ]
+}

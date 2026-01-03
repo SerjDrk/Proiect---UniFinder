@@ -1,0 +1,1432 @@
+{
+  "programs": [
+    {
+      "id": "usm_info",
+      "name": "Informatica",
+      "universityId": "usm",
+      "facultyId": "usm_f1",
+      "website": "https://usm.md/",
+      "description": "Algoritmi, programare, baze de date, AI de baza",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform PDF taxe USM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admitere.usm.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.2,
+        "I": 0.9,
+        "A": 0.2,
+        "S": 0.3,
+        "E": 0.3,
+        "C": 0.6
+      }
+    },
+    {
+      "id": "usm_drept",
+      "name": "Drept",
+      "universityId": "usm",
+      "facultyId": "usm_f2",
+      "website": "https://usm.md/",
+      "description": "Drept constitutional, civil, penal, procedura",
+      "language": "RO",
+      "duration": "4 ani",
+      "form": "zi",
+      "tuition": "conform PDF taxe USM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admitere.usm.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.1,
+        "I": 0.4,
+        "A": 0.2,
+        "S": 0.4,
+        "E": 0.5,
+        "C": 0.8
+      }
+    },
+    {
+      "id": "utm_cti",
+      "name": "Calculatoare si Tehnologia Informatiei",
+      "universityId": "utm",
+      "facultyId": "utm_f1",
+      "website": "https://utm.md/",
+      "description": "Inginerie software, retele, sisteme embedded",
+      "language": "RO",
+      "duration": "4 ani",
+      "form": "zi",
+      "tuition": "conform PDF/portal UTM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.3,
+        "I": 0.85,
+        "A": 0.2,
+        "S": 0.25,
+        "E": 0.35,
+        "C": 0.6
+      }
+    },
+    {
+      "id": "utm_auto",
+      "name": "Automatica si Informatica Aplicata",
+      "universityId": "utm",
+      "facultyId": "utm_f1",
+      "website": "https://utm.md/",
+      "description": "Control automat, IoT, robotica",
+      "language": "RO",
+      "duration": "4 ani",
+      "form": "zi",
+      "tuition": "conform PDF/portal UTM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.45,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.25,
+        "E": 0.3,
+        "C": 0.5
+      }
+    },
+    {
+      "id": "utm_arh",
+      "name": "Arhitectura",
+      "universityId": "utm",
+      "facultyId": "utm_f3",
+      "website": "https://utm.md/",
+      "description": "Proiectare, urbanism, design",
+      "language": "RO",
+      "duration": "5 ani",
+      "form": "zi",
+      "tuition": "conform portal UTM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.35,
+        "I": 0.4,
+        "A": 0.8,
+        "S": 0.3,
+        "E": 0.3,
+        "C": 0.4
+      }
+    },
+    {
+      "id": "asem_cont",
+      "name": "Contabilitate si Audit",
+      "universityId": "asem",
+      "facultyId": "asem_f2",
+      "website": "https://ase.md/",
+      "description": "Raportare financiara, audit, fiscalitate",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "vezi taxe ASEM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admitere.ase.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.2,
+        "I": 0.55,
+        "A": 0.2,
+        "S": 0.35,
+        "E": 0.5,
+        "C": 0.85
+      }
+    },
+    {
+      "id": "asem_mark",
+      "name": "Marketing si Logistica",
+      "universityId": "asem",
+      "facultyId": "asem_f1",
+      "website": "https://ase.md/",
+      "description": "Strategie de marketing, digital, lant de aprovizionare",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "vezi taxe ASEM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admitere.ase.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.2,
+        "I": 0.4,
+        "A": 0.45,
+        "S": 0.6,
+        "E": 0.7,
+        "C": 0.5
+      }
+    },
+    {
+      "id": "asem_cibern",
+      "name": "Cibernetica, Statistica si Informatica Economica",
+      "universityId": "asem",
+      "facultyId": "asem_f3",
+      "website": "https://ase.md/",
+      "description": "Analiza de date, modelare economica, BI",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "vezi taxe ASEM",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admitere.ase.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.75,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.45,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "usmf_med",
+      "name": "Medicina Generala",
+      "universityId": "usmf",
+      "facultyId": "usmf_f1",
+      "website": "https://usmf.md/",
+      "description": "Preclinice, clinice, practica in spitale",
+      "language": "RO",
+      "duration": "6 ani",
+      "form": "zi",
+      "tuition": "conform taxelor USMF",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admission.usmf.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.35,
+        "I": 0.7,
+        "A": 0.25,
+        "S": 0.75,
+        "E": 0.35,
+        "C": 0.5
+      }
+    },
+    {
+      "id": "usmf_stom",
+      "name": "Stomatologie",
+      "universityId": "usmf",
+      "facultyId": "usmf_f2",
+      "website": "https://usmf.md/",
+      "description": "Protetica, chirurgie oro-maxilo-faciala, estetica dentara",
+      "language": "RO",
+      "duration": "5 ani",
+      "form": "zi",
+      "tuition": "conform taxelor USMF",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admission.usmf.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.45,
+        "I": 0.65,
+        "A": 0.35,
+        "S": 0.6,
+        "E": 0.4,
+        "C": 0.55
+      }
+    },
+    {
+      "id": "usmf_far",
+      "name": "Farmacie",
+      "universityId": "usmf",
+      "facultyId": "usmf_f3",
+      "website": "https://usmf.md/",
+      "description": "Chimie farmaceutica, tehnologie farmaceutica, farmacologie",
+      "language": "RO",
+      "duration": "5 ani",
+      "form": "zi",
+      "tuition": "conform taxelor USMF",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://admission.usmf.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.35,
+        "I": 0.65,
+        "A": 0.25,
+        "S": 0.45,
+        "E": 0.35,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "upsc_psih",
+      "name": "Psihopedagogie",
+      "universityId": "upsc",
+      "facultyId": "upsc_f1",
+      "website": "https://upsc.md/",
+      "description": "Psihologie educationala, didactica moderna",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "vezi portal UPSC",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://upsc.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.1,
+        "I": 0.45,
+        "A": 0.35,
+        "S": 0.85,
+        "E": 0.4,
+        "C": 0.5
+      }
+    },
+    {
+      "id": "upsc_ef",
+      "name": "Educatie Fizica si Sport",
+      "universityId": "upsc",
+      "facultyId": "upsc_f2",
+      "website": "https://upsc.md/",
+      "description": "Antrenorat, kinetoterapie de baza, management sportiv",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "vezi portal UPSC",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://upsc.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.65,
+        "I": 0.35,
+        "A": 0.3,
+        "S": 0.6,
+        "E": 0.45,
+        "C": 0.4
+      }
+    },
+    {
+      "id": "upsc_art",
+      "name": "Arte Plastice si Design",
+      "universityId": "upsc",
+      "facultyId": "upsc_f3",
+      "website": "https://upsc.md/",
+      "description": "Pictura, grafica, design vizual",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "vezi portal UPSC",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://upsc.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.2,
+        "I": 0.35,
+        "A": 0.85,
+        "S": 0.4,
+        "E": 0.45,
+        "C": 0.35
+      }
+    },
+    {
+      "id": "usarb_adm",
+      "name": "Administratie Publica",
+      "universityId": "usarb",
+      "facultyId": "usarb_f1",
+      "website": "https://usarb.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://usarb.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "usarb_info",
+      "name": "Informatica",
+      "universityId": "usarb",
+      "facultyId": "usarb_f1",
+      "website": "https://usarb.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://usarb.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "amtap_adm",
+      "name": "Administratie Publica",
+      "universityId": "amtap",
+      "facultyId": "amtap_f1",
+      "website": "https://amtap.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://amtap.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "amtap_info",
+      "name": "Informatica",
+      "universityId": "amtap",
+      "facultyId": "amtap_f1",
+      "website": "https://amtap.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://amtap.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "amfa_adm",
+      "name": "Administratie Publica",
+      "universityId": "amfa",
+      "facultyId": "amfa_f1",
+      "website": "https://amfa.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://amfa.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "amfa_info",
+      "name": "Informatica",
+      "universityId": "amfa",
+      "facultyId": "amfa_f1",
+      "website": "https://amfa.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://amfa.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "police_academy_adm",
+      "name": "Administratie Publica",
+      "universityId": "police_academy",
+      "facultyId": "police_academy_f1",
+      "website": "https://academy.police.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://academy.police.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "police_academy_info",
+      "name": "Informatica",
+      "universityId": "police_academy",
+      "facultyId": "police_academy_f1",
+      "website": "https://academy.police.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://academy.police.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "usem_adm",
+      "name": "Administratie Publica",
+      "universityId": "usem",
+      "facultyId": "usem_f1",
+      "website": "https://usem.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://usem.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "usem_info",
+      "name": "Informatica",
+      "universityId": "usem",
+      "facultyId": "usem_f1",
+      "website": "https://usem.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://usem.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "uspee_adm",
+      "name": "Administratie Publica",
+      "universityId": "uspee",
+      "facultyId": "uspee_f1",
+      "website": "https://uspee.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://uspee.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "uspee_info",
+      "name": "Informatica",
+      "universityId": "uspee",
+      "facultyId": "uspee_f1",
+      "website": "https://uspee.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://uspee.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "ulim_adm",
+      "name": "Administratie Publica",
+      "universityId": "ulim",
+      "facultyId": "ulim_f1",
+      "website": "https://ulim.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://ulim.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "ulim_info",
+      "name": "Informatica",
+      "universityId": "ulim",
+      "facultyId": "ulim_f1",
+      "website": "https://ulim.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://ulim.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "iminova_adm",
+      "name": "Administratie Publica",
+      "universityId": "iminova",
+      "facultyId": "iminova_f1",
+      "website": "https://www.imi-nova.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://www.imi-nova.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "iminova_info",
+      "name": "Informatica",
+      "universityId": "iminova",
+      "facultyId": "iminova_f1",
+      "website": "https://www.imi-nova.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://www.imi-nova.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "criminology_institute_adm",
+      "name": "Administratie Publica",
+      "universityId": "criminology_institute",
+      "facultyId": "criminology_institute_f1",
+      "website": "https://old.criminology.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://old.criminology.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "criminology_institute_info",
+      "name": "Informatica",
+      "universityId": "criminology_institute",
+      "facultyId": "criminology_institute_f1",
+      "website": "https://old.criminology.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://old.criminology.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "slavonic_university_adm",
+      "name": "Administratie Publica",
+      "universityId": "slavonic_university",
+      "facultyId": "slavonic_university_f1",
+      "website": "https://usch.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://usch.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "slavonic_university_info",
+      "name": "Informatica",
+      "universityId": "slavonic_university",
+      "facultyId": "slavonic_university_f1",
+      "website": "https://usch.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://usch.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "uccm_adm",
+      "name": "Administratie Publica",
+      "universityId": "uccm",
+      "facultyId": "uccm_f1",
+      "website": "https://uccm.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://uccm.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "uccm_info",
+      "name": "Informatica",
+      "universityId": "uccm",
+      "facultyId": "uccm_f1",
+      "website": "https://uccm.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://uccm.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "aum_adm",
+      "name": "Administratie Publica",
+      "universityId": "aum",
+      "facultyId": "aum_f1",
+      "website": "https://aum.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://aum.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "aum_info",
+      "name": "Informatica",
+      "universityId": "aum",
+      "facultyId": "aum_f1",
+      "website": "https://aum.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://aum.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "comrat_adm",
+      "name": "Administratie Publica",
+      "universityId": "comrat",
+      "facultyId": "comrat_f1",
+      "website": "https://kdu.md/",
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://kdu.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "comrat_info",
+      "name": "Informatica",
+      "universityId": "comrat",
+      "facultyId": "comrat_f1",
+      "website": "https://kdu.md/",
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": "https://kdu.md/",
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    },
+    {
+      "id": "cahul_adm",
+      "name": "Administratie Publica",
+      "universityId": "cahul",
+      "facultyId": "cahul_f1",
+      "website": null,
+      "description": "Politici publice, management institutional",
+      "language": "RO",
+      "duration": "3 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": null,
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.15,
+        "I": 0.45,
+        "A": 0.25,
+        "S": 0.55,
+        "E": 0.65,
+        "C": 0.7
+      }
+    },
+    {
+      "id": "cahul_info",
+      "name": "Informatica",
+      "universityId": "cahul",
+      "facultyId": "cahul_f1",
+      "website": null,
+      "description": "Fundamente de programare si baze de date",
+      "language": "RO",
+      "duration": "3-4 ani",
+      "form": "zi",
+      "tuition": "conform portal universitatii",
+      "admissionRequirements": [
+        "Diploma BAC",
+        "Dosar complet conform cerintelor universitatii"
+      ],
+      "admissionSteps": [
+        "Depune online dosarul",
+        "Confirma dosarul si achita taxa"
+      ],
+      "applicationLink": null,
+      "positives": [
+        "Disponibil offline in aplicatie",
+        "Linkuri oficiale in calendar/admitere"
+      ],
+      "negatives": [],
+      "riasec": {
+        "R": 0.25,
+        "I": 0.8,
+        "A": 0.25,
+        "S": 0.35,
+        "E": 0.4,
+        "C": 0.65
+      }
+    }
+  ]
+}

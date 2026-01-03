@@ -1,0 +1,979 @@
+{
+  "meta": {
+    "schema_version": "1.1",
+    "generated_at": "2026-01-03",
+    "timezone": "Europe/Chisinau",
+    "country": "Republica Moldova",
+    "language": "ro",
+    "coverage_note": "Dataset orientat pentru aplicatii educationale (profil, recomandari, informare). Contine lista institutiilor + linkuri oficiale pentru oferta/taxe. Listele complete de specialitati/program sunt lasate ca URL-uri catre tabele/PDF-uri oficiale pentru a fi parsate automat in baza de date. | v1.1 adauga structura faculties/programs (template).",
+    "primary_sources": [
+      {
+        "name": "ANACEC - Evaluari externe (Invatamant superior)",
+        "url": "https://anacec.md/ro/evaluari-extern?field_tip_institutie_value=Invatamant%20superior"
+      },
+      {
+        "name": "Platforma guvernamentala eAdmitere",
+        "url": "https://eadmitere.gov.md/"
+      },
+      {
+        "name": "MEC - Admiterea 2025 (context/proceduri)",
+        "url": "https://www.mec.gov.md/ro/content/admiterea-2025"
+      }
+    ],
+    "how_to_complete_missing_data": [
+      "Pentru campurile cu valoare null (ex: tuition_pdf_2025_2026), cauta pe site-ul oficial sectiunea 'Admitere' / 'Taxe de studii' si salveaza linkul direct catre PDF/tabel.",
+      "Optional: adauga un modul de 'data fetcher' care descarca HTML/PDF si parseaza tabelele in campul universities[].programs[]."
+    ]
+  },
+  "admission": {
+    "platform": {
+      "name": "eAdmitere",
+      "url": "https://eadmitere.gov.md/",
+      "notes": [
+        "Multe universitati din Moldova folosesc platforma guvernamentala eAdmitere pentru depunerea dosarelor.",
+        "An de an termenele si regulile pot varia; aplicatia trebuie sa trateze calendarul ca informatie variabila."
+      ]
+    },
+    "general_requirements": {
+      "licenta": [
+        "Diploma de bacalaureat (sau echivalent, conform regulilor curente).",
+        "Act de identitate.",
+        "Documente aditionale in functie de categorie (ex: straini, minoritati, facilitati)."
+      ],
+      "master": [
+        "Diploma de licenta (sau echivalent).",
+        "Act de identitate.",
+        "Posibil interviu/portofoliu/concurs in functie de program (ex: arte)."
+      ]
+    },
+    "process_steps_generic": [
+      {
+        "step": 1,
+        "title": "Alegerea programelor",
+        "details": "Selectezi universitati + programe (licenta/master)."
+      },
+      {
+        "step": 2,
+        "title": "Depunere dosar",
+        "details": "Depui online (eadmitere) sau conform procedurii universitatii."
+      },
+      {
+        "step": 3,
+        "title": "Verificare / validare",
+        "details": "Universitatea verifica dosarul, solicita completari daca e cazul."
+      },
+      {
+        "step": 4,
+        "title": "Rezultate",
+        "details": "Se afiseaza rezultate intermediare/finale; confirmi locul in termenele stabilite."
+      },
+      {
+        "step": 5,
+        "title": "Inmatriculare",
+        "details": "Achitare (daca e cu taxa) + prezentare originalele actelor, unde se cere."
+      }
+    ]
+  },
+  "skills_taxonomy": {
+    "description": "Taxonomie simplificata pentru a atasa 'skills recomandate' si 'skills dobandite' la domenii/programe.",
+    "domains": [
+      {
+        "domain_code": "061",
+        "domain_name": "Tehnologii informationale si comunicatii",
+        "skills_recommended": [
+          "matematica de baza",
+          "gandire logica",
+          "engleza tehnica",
+          "rabdare",
+          "lucru in echipa"
+        ],
+        "skills_gained_typical": [
+          "programare",
+          "algoritmi",
+          "baze de date",
+          "retele",
+          "securitate",
+          "gestionare proiecte"
+        ],
+        "careers_typical": [
+          "software developer",
+          "data analyst",
+          "sysadmin/devops",
+          "QA",
+          "cybersecurity"
+        ]
+      },
+      {
+        "domain_code": "041",
+        "domain_name": "Business, administrare si economie",
+        "skills_recommended": [
+          "matematica financiara de baza",
+          "comunicare",
+          "organizare",
+          "excel/foi de calcul"
+        ],
+        "skills_gained_typical": [
+          "contabilitate/finante",
+          "management",
+          "marketing",
+          "analiza date",
+          "planificare"
+        ],
+        "careers_typical": [
+          "economist",
+          "accountant",
+          "marketing specialist",
+          "manager",
+          "analyst"
+        ]
+      },
+      {
+        "domain_code": "042",
+        "domain_name": "Drept",
+        "skills_recommended": [
+          "citire atenta",
+          "argumentare",
+          "scriere",
+          "disciplina"
+        ],
+        "skills_gained_typical": [
+          "drept civil/penal",
+          "procedura",
+          "analiza cazurilor",
+          "etica profesionala"
+        ],
+        "careers_typical": [
+          "jurist",
+          "consilier juridic",
+          "avocat (cu conditii)",
+          "notariat (cu conditii)"
+        ]
+      },
+      {
+        "domain_code": "091",
+        "domain_name": "Sanatate (medicina, farmacie, asistenta)",
+        "skills_recommended": [
+          "biologie",
+          "chimie",
+          "empatie",
+          "rezistenta la stres",
+          "memorie"
+        ],
+        "skills_gained_typical": [
+          "diagnostic/clinica (in functie de program)",
+          "farmacologie",
+          "practica clinica",
+          "comunicare cu pacientul"
+        ],
+        "careers_typical": [
+          "medic (cu rezidentiat)",
+          "farmacist",
+          "asistent medical",
+          "tehnician"
+        ]
+      },
+      {
+        "domain_code": "021",
+        "domain_name": "Arte",
+        "skills_recommended": [
+          "portofoliu",
+          "creativitate",
+          "disciplina",
+          "practica constanta"
+        ],
+        "skills_gained_typical": [
+          "tehnici artistice",
+          "compozitie",
+          "istorie/teorie",
+          "productie artistica"
+        ],
+        "careers_typical": [
+          "artist",
+          "designer",
+          "actor/muzician",
+          "profesor (cu modul psihopedagogic)"
+        ]
+      },
+      {
+        "domain_code": "011",
+        "domain_name": "Educatie / stiinte ale educatiei",
+        "skills_recommended": [
+          "comunicare",
+          "rabdare",
+          "empatie",
+          "organizare"
+        ],
+        "skills_gained_typical": [
+          "metodici de predare",
+          "psihopedagogie",
+          "management educational"
+        ],
+        "careers_typical": [
+          "profesor",
+          "educator",
+          "psihopedagog",
+          "manager educational"
+        ]
+      },
+      {
+        "domain_code": "071-073",
+        "domain_name": "Inginerie/transport/constructii/productie",
+        "skills_recommended": [
+          "matematica",
+          "fizica",
+          "gandire spatiala",
+          "atentie la detalii"
+        ],
+        "skills_gained_typical": [
+          "proiectare",
+          "procese tehnologice",
+          "management tehnic",
+          "siguranta"
+        ],
+        "careers_typical": [
+          "inginer",
+          "tehnolog",
+          "project manager tehnic",
+          "specialist mentenanta"
+        ]
+      },
+      {
+        "domain_code": "100",
+        "domain_name": "Sport si kinetoterapie",
+        "skills_recommended": [
+          "fitness",
+          "disciplina",
+          "comunicare",
+          "biologie/anatomie de baza"
+        ],
+        "skills_gained_typical": [
+          "antrenament",
+          "kineziologie",
+          "nutritie de baza",
+          "management sportiv"
+        ],
+        "careers_typical": [
+          "antrenor",
+          "kineziterapeut (in functie de program)",
+          "manager sportiv"
+        ]
+      }
+    ]
+  },
+  "universities": [
+    {
+      "id": "usm",
+      "name": "Universitatea de Stat din Moldova",
+      "acronym": "USM",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://usm.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "info_portal": "https://admitere.usm.md/",
+        "fees_urls": {
+          "bachelor": "https://admitere.usm.md/?page_id=3740",
+          "master": "https://admitere.usm.md/?page_id=3741"
+        },
+        "tuition_pdf_2025_2026": "https://usm.md/wp-content/uploads/LISTA-TAXE-de-STUDII-2025-2026.pdf"
+      },
+      "reorganizations": [
+        {
+          "entity": "Academia de Administrare Publica",
+          "type": "absorbita",
+          "effective_year": 2022,
+          "notes": "Reforma structurala (HG 485/2022): Academia de Administrare Publica a fost absorbita in structura USM."
+        },
+        {
+          "entity": "Universitatea de Stat de Educatie Fizica si Sport",
+          "type": "fuzionare/absortie",
+          "effective_year": 2023,
+          "notes": "Guvernul a aprobat fuzionarea USEFS cu USM (decembrie 2023), transfer pana la 1 septembrie 2024."
+        },
+        {
+          "entity": "Universitatea de Stat \"Dimitrie Cantemir\"",
+          "type": "absorbita",
+          "effective_year": 2020,
+          "notes": "Absorbita de USM (informatia apare in surse publice despre reorganizare)."
+        }
+      ],
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf_or_official_portal",
+        "note": "Taxele variaza pe facultati si forma de studii; vezi PDF/portalul de admitere."
+      },
+      "programs_full_list_urls": {
+        "offer": "https://admitere.usm.md/",
+        "fees_bachelor": "https://admitere.usm.md/?page_id=3740",
+        "fees_master": "https://admitere.usm.md/?page_id=3741"
+      },
+      "faculties": [
+        {
+          "id": "usm-fmi",
+          "name": "Matematica si Informatica"
+        },
+        {
+          "id": "usm-drept",
+          "name": "Drept"
+        },
+        {
+          "id": "usm-litere",
+          "name": "Litere"
+        }
+      ],
+      "programs": [
+        {
+          "id": "usm-lic-informatica",
+          "name": "Informatica",
+          "cycle": "licenta",
+          "faculty_id": "usm-fmi",
+          "domain_code": "061",
+          "study_forms": [
+            "zi"
+          ],
+          "languages": [
+            "ro"
+          ],
+          "duration_years": 3,
+          "skills": [
+            "Algoritmi",
+            "Programare",
+            "Baze de date",
+            "AI de baza"
+          ],
+          "tuition": {
+            "currency": "MDL",
+            "by_form": {
+              "zi": null
+            },
+            "note": "Completeaza din taxele oficiale USM."
+          }
+        },
+        {
+          "id": "usm-lic-drept",
+          "name": "Drept",
+          "cycle": "licenta",
+          "faculty_id": "usm-drept",
+          "domain_code": "042",
+          "study_forms": [
+            "zi"
+          ],
+          "languages": [
+            "ro"
+          ],
+          "duration_years": 4,
+          "skills": [
+            "Drept constitutional",
+            "Drept civil",
+            "Drept penal",
+            "Procedura"
+          ],
+          "tuition": {
+            "currency": "MDL",
+            "by_form": {
+              "zi": null
+            },
+            "note": "Completeaza din taxele oficiale USM."
+          }
+        }
+      ],
+      "programs_data_source_hint": {
+        "primary": "https://admitere.usm.md/",
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "utm",
+      "name": "Universitatea Tehnica a Moldovei",
+      "acronym": "UTM",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://utm.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "info_url": "https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/",
+        "tuition_pdf_2025_2026": null
+      },
+      "reorganizations": [
+        {
+          "entity": "Universitatea Agrara de Stat din Moldova",
+          "type": "absorbita",
+          "effective_year": 2023,
+          "notes": "Din 1 ianuarie 2023, USAM a intrat juridic in componența UTM (reforma universitara)."
+        }
+      ],
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf",
+        "note": "Taxele sunt in PDF (licenta/master) pe programe si forme."
+      },
+      "programs_full_list_urls": {
+        "fees_pdf": null,
+        "admission_info": "https://utm.md/blog/2025/08/09/admiterea-2025-aviz-important-pentru-candidatii-la-studii-la-utm/"
+      },
+      "data_quality_warnings": [
+        "Unele URL-uri au fost eliminate deoarece nu au fost confirmate in snapshotul curent. Folositi site-ul oficial / eAdmitere pentru a completa campurile."
+      ],
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "asem",
+      "name": "Academia de Studii Economice din Moldova",
+      "acronym": "ASEM",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://ase.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "admissions_site": "https://admitere.ase.md/",
+        "fees_url": "https://admitere.ase.md/taxe-studii/"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_web_table",
+        "note": "Taxele sunt listate pe facultati/programe (zi/frecventa redusa/straine)."
+      },
+      "programs_full_list_urls": {
+        "offer": "https://admitere.ase.md/",
+        "fees": "https://admitere.ase.md/taxe-studii/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": "https://admitere.ase.md/",
+        "fees": "https://admitere.ase.md/taxe-studii/",
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "usmf",
+      "name": "Universitatea de Stat de Medicina si Farmacie „Nicolae Testemitanu”",
+      "acronym": "USMF",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://usmf.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "admissions_site": "https://admission.usmf.md/",
+        "fees_url": "https://admission.usmf.md/en/fees/"
+      },
+      "tuition": {
+        "currency": "EUR",
+        "data_quality": "official_web_page",
+        "note": "USMF publica frecvent taxe in EUR (mai ales pentru candidati straini); pentru detalii vezi pagina oficiala."
+      },
+      "programs_full_list_urls": {
+        "fees": "https://admission.usmf.md/en/fees/",
+        "admission": "https://admission.usmf.md/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": "https://admission.usmf.md/en/fees/",
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "upsc",
+      "name": "Universitatea Pedagogica de Stat „Ion Creanga” din Chisinau",
+      "acronym": "UPSC",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://upsc.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "tuition_pdf_2025_2026_bachelor": "https://upsc.md/wp-content/uploads/2025/07/Taxe_studii_pagina_web_licenta_UPSC_2025.pdf"
+      },
+      "reorganizations": [
+        {
+          "entity": "Universitatea de Stat din Tiraspol",
+          "type": "absorbita",
+          "effective_year": 2023,
+          "notes": "Din 1 ianuarie 2023, UST a intrat juridic in componența UPSC (reforma universitara)."
+        },
+        {
+          "entity": "Universitatea de Stat „Grigore Țamblac” din Taraclia",
+          "type": "reorganizata/integrare",
+          "effective_year": 2023,
+          "notes": "Reforma universitara a vizat si integrarea/unificarea unor institutii; verificati statusul curent in oferta UPSC."
+        }
+      ],
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf",
+        "note": "PDF contine lista programelor licenta + taxe (zi/frecventa redusa)."
+      },
+      "programs_full_list_urls": {
+        "fees_pdf_bachelor": "https://upsc.md/wp-content/uploads/2025/07/Taxe_studii_pagina_web_licenta_UPSC_2025.pdf",
+        "site": "https://upsc.md/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "usarb",
+      "name": "Universitatea de Stat „Alecu Russo” din Balti",
+      "acronym": "USARB",
+      "type": "public",
+      "status": "active",
+      "city": "Balti",
+      "website": "https://usarb.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "admissions_portal": "https://admitere.usarb.md/",
+        "tuition_and_specialties_2025_2026": "https://admitere.usarb.md/page/23"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_web_table",
+        "note": "Pagina include nomenclatorul taxelor 2025-2026 + denumirea specialitatilor si coduri."
+      },
+      "programs_full_list_urls": {
+        "fees_and_specialties": "https://admitere.usarb.md/page/23"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "amtap",
+      "name": "Academia de Muzica, Teatru si Arte Plastice",
+      "acronym": "AMTAP",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://amtap.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "tuition_pdf_2025_2026": "https://amtap.md/sites/default/files/2025-07/Taxe%20de%20studii%20a.u.%202025-2026.pdf"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf",
+        "note": "Arte au frecvent probe de aptitudini/portofoliu; verificati actele de admitere pe site."
+      },
+      "programs_full_list_urls": {
+        "fees_pdf": "https://amtap.md/sites/default/files/2025-07/Taxe%20de%20studii%20a.u.%202025-2026.pdf",
+        "site": "https://amtap.md/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": "https://amtap.md/sites/default/files/2025-07/Taxe%20de%20studii%20a.u.%202025-2026.pdf",
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "amfa",
+      "name": "Academia Militara a Fortelor Armate „Alexandru cel Bun”",
+      "acronym": "AMFA",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://amfa.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "admission_info_url": "https://amfa.md/admitere/",
+        "tuition_note": "Taxele/conditiile pot fi speciale (studii militare)."
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "media_report_or_internal_rules",
+        "note": "Pentru programe militare, modelul buget/contract poate fi diferit; folositi sursele oficiale AMFA."
+      },
+      "programs_full_list_urls": {
+        "admission": "https://amfa.md/admitere/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "police_academy",
+      "name": "Academia „Stefan cel Mare” a Ministerului Afacerilor Interne",
+      "acronym": "ASM-MAI",
+      "type": "public",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://academy.police.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "tuition_pdf_2025_2026": "https://academy.police.md/wp-content/uploads/2025/07/TaxeStudii2025-2026.pdf"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf",
+        "note": "PDF contine taxe pe programe si forme (licenta/master)."
+      },
+      "programs_full_list_urls": {
+        "fees_pdf": "https://academy.police.md/wp-content/uploads/2025/07/TaxeStudii2025-2026.pdf",
+        "site": "https://academy.police.md/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": "https://academy.police.md/wp-content/uploads/2025/07/TaxeStudii2025-2026.pdf",
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "usem",
+      "name": "Universitatea de Studii Europene din Moldova",
+      "acronym": "USEM",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://usem.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "tuition_pdf_2025_2026": null
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf",
+        "note": "Daca PDF-ul 2025-2026 nu e disponibil public, folositi pagina de stiri/avize USEM."
+      },
+      "programs_full_list_urls": {
+        "site": "https://usem.md/"
+      },
+      "data_quality_warnings": [
+        "Unele URL-uri au fost eliminate deoarece nu au fost confirmate in snapshotul curent. Folositi site-ul oficial / eAdmitere pentru a completa campurile."
+      ],
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "uspee",
+      "name": "Universitatea de Studii Politice si Economice Europene „Constantin Stere”",
+      "acronym": "USPEE",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://uspee.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "tuition_pdf_2025_2026": null
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf",
+        "note": "Taxe in PDF pe specialitati."
+      },
+      "programs_full_list_urls": {
+        "site": "https://uspee.md/"
+      },
+      "data_quality_warnings": [
+        "Unele URL-uri au fost eliminate deoarece nu au fost confirmate in snapshotul curent. Folositi site-ul oficial / eAdmitere pentru a completa campurile."
+      ],
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "ulim",
+      "name": "Universitatea Libera Internationala din Moldova",
+      "acronym": "ULIM",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://ulim.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "admission_page": "https://ulim.md/admitere/",
+        "fees_urls": {
+          "bachelor": "https://ulim.md/licenta/taxa-de-studii/",
+          "master": "https://ulim.md/masterat-2/taxa-de-studii/",
+          "doctorate": "https://ulim.md/doctorat/taxa-de-studii/"
+        }
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_web_table",
+        "note": "ULIM publica taxe separat pe cicluri (licenta/master/doctorat) pe pagini dedicate."
+      },
+      "programs_full_list_urls": {
+        "admission": "https://ulim.md/admitere/",
+        "fees_bachelor": "https://ulim.md/licenta/taxa-de-studii/",
+        "fees_master": "https://ulim.md/masterat-2/taxa-de-studii/"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "iminova",
+      "name": "Institutul International de Management „IMI-NOVA”",
+      "acronym": "IMI-NOVA",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://www.imi-nova.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "admission_page": "https://imi-nova.md/pages/admiterea.html",
+        "fees_pdf_last_known": "https://imi-nova.md/images/files/Taxe.pdf"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_pdf_but_may_be_outdated",
+        "note": "Taxe.pdf este publicat pe site, dar poate fi din ani anteriori; verificati pagina de admitere curenta."
+      },
+      "programs_sample": [
+        {
+          "name": "Contabilitate",
+          "domain_code": "041"
+        },
+        {
+          "name": "Marketing si logistica",
+          "domain_code": "041"
+        },
+        {
+          "name": "Business si administrare",
+          "domain_code": "041"
+        },
+        {
+          "name": "Finante si banci",
+          "domain_code": "041"
+        },
+        {
+          "name": "Economie mondiala si REI",
+          "domain_code": "041"
+        },
+        {
+          "name": "Turism",
+          "domain_code": "101"
+        }
+      ],
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "criminology_institute",
+      "name": "Institutul de Stiinte Penale si Criminologie Aplicata",
+      "acronym": "ISPCA",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://old.criminology.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "fees_url_ro": "https://old.criminology.md/index.php/ro/2016-03-11-22-36-19/cota-de-admitere",
+        "fees_url_ru": "https://old.criminology.md/index.php/ru/blog-2/cota-de-admitere-2"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_web_page",
+        "note": "Taxele sunt publicate pe site (RO/RU), pe specialitati si forme."
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "slavonic_university",
+      "name": "Universitatea Slavona",
+      "acronym": "USCH",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://usch.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "tuition_2025_2026_url": "https://admiterea.usch.md/taxe-de-studii/"
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "official_web_table",
+        "note": "Pagina de admitere afiseaza taxele pe specialitati pentru anul universitar 2025-2026."
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "uccm",
+      "name": "Universitatea Cooperatist-Comerciala din Moldova",
+      "acronym": "UCCM",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://uccm.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "note": "Taxele/Oferta se gasesc de obicei pe site-ul oficial UCCM (sectiunea Admitere)."
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "unknown_missing_in_this_snapshot",
+        "note": "Completeaza cu URL-ul exact al tabelului/PDF-ului pentru anul curent."
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "aum",
+      "name": "American University of Moldova",
+      "acronym": "AUM",
+      "type": "private",
+      "status": "active",
+      "city": "Chisinau",
+      "website": "https://aum.md/",
+      "admissions": {
+        "eadmitere_supported": false,
+        "tuition_url": "https://aum.md/tuition/"
+      },
+      "tuition": {
+        "currency": "EUR",
+        "data_quality": "official_web_page",
+        "note": "Tuition page (in engleza) cu costuri si taxe aditionale."
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "comrat",
+      "name": "Universitatea de Stat din Comrat",
+      "acronym": "KDU",
+      "type": "public",
+      "status": "active",
+      "city": "Comrat",
+      "website": "https://kdu.md/",
+      "admissions": {
+        "eadmitere_supported": true,
+        "note": "Verifica oferta/taxele pe site sau in eAdmitere."
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "unknown_missing_in_this_snapshot"
+      },
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    },
+    {
+      "id": "cahul",
+      "name": "Universitatea de Stat „B.P. Hasdeu” din Cahul",
+      "acronym": "USC",
+      "type": "public",
+      "status": "active",
+      "city": "Cahul",
+      "website": null,
+      "admissions": {
+        "eadmitere_supported": true,
+        "note": "Verifica oferta/taxele pe site-ul oficial sau in eAdmitere."
+      },
+      "tuition": {
+        "currency": "MDL",
+        "data_quality": "unknown_missing_in_this_snapshot"
+      },
+      "notes": [
+        "Website-ul oficial nu a fost confirmat in acest snapshot. Recomandare: folositi eAdmitere sau lista ANACEC pentru a identifica URL-ul corect."
+      ],
+      "faculties": [],
+      "programs": [],
+      "programs_data_source_hint": {
+        "primary": null,
+        "fees": null,
+        "notes": "Completeaza 'faculties' si 'programs' prin import/parsing din sursele oficiale de mai sus."
+      }
+    }
+  ],
+  "historical_or_merged_entities": [
+    {
+      "id": "usefs",
+      "name": "Universitatea de Stat de Educatie Fizica si Sport",
+      "status": "merged_into_usm",
+      "effective_year": 2024,
+      "notes": "Fuzionare/absorbtie in USM; programele pot exista ca institut in cadrul USM."
+    },
+    {
+      "id": "usam",
+      "name": "Universitatea Agrara de Stat din Moldova",
+      "status": "merged_into_utm",
+      "effective_year": 2023,
+      "notes": "Integrata in UTM."
+    },
+    {
+      "id": "ust",
+      "name": "Universitatea de Stat din Tiraspol",
+      "status": "merged_into_upsc",
+      "effective_year": 2023,
+      "notes": "Integrata in UPSC."
+    },
+    {
+      "id": "usdc",
+      "name": "Universitatea de Stat \"Dimitrie Cantemir\"",
+      "status": "merged_into_usm",
+      "effective_year": 2020,
+      "notes": "Integrata in USM (reorganizare)."
+    }
+  ]
+}
